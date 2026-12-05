@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(135deg, #FCE4EC, #F8C8D4, #E9A3B5);
+    color: #722F45;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game-container {
+    background: #FFF8F8;
+    width: 100%;
+    max-width: 430px;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 35px #8B354B25;
+    border: 1px solid #F3CCD5;
+}
+
+h1 {
+    font-size: 34px;
+    color: #8F354F;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #B66B80;
+    margin-bottom: 25px;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    background: #FBE5EA;
+    padding: 18px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+}
+
+.score h3 {
+    font-size: 16px;
+    color: #9B5268;
+}
+
+.score p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #A13D5B;
+    margin-top: 8px;
+}
+
+#status {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #8F354F;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.cell {
+    aspect-ratio: 1;
+    border: 2px solid #F0C1CD;
+    border-radius: 17px;
+    background: #FCE8ED;
+    font-size: 42px;
+    font-weight: bold;
+    color: #A13D5B;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.cell:hover {
+    background: #F6CDD8;
+    transform: scale(1.04);
+}
+
+.cell:nth-child(even) {
+    background: #F8DCE4;
+}
+
+.cell:nth-child(even):hover {
+    background: #F2C1CE;
+}
+
+#restart {
+    background: #8F354F;
+    color: #FFFFFF;
+    border: none;
+    padding: 14px 27px;
+    border-radius: 13px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+#restart:hover {
+    background: #641F37;
+    transform: translateY(-2px);
+}
+
+.footer {
+    margin-top: 25px;
+    color: #B66B80;
+    font-size: 13px;
+}
+
+@media (max-width: 400px) {
+    .game-container {
+        padding: 20px;
+    }
+
+    .cell {
+        font-size: 34px;
+    }
+}
